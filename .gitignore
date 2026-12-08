@@ -1,0 +1,19 @@
+# Dependencies & virtual environments
+node_modules/
+backend/.venv/
+.venv/
+
+# Build & cache artifacts
+dist/
+__pycache__/
+*.py[cod]
+
+# Local environment & database
+.env
+backend/.env
+backend/*.db
+*.sqlite3
+
+# Scratch / empty helper folders
+outputs/
+work/
